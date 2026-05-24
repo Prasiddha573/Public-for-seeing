@@ -1,0 +1,188 @@
+{
+  "version": 0.6,
+  "generator": "tactical-disaster-simulation-demo-v2",
+  "_comment": "Densified offline snapshot that mirrors python_backend/data/kavrepalanchok.json so the offline preview shows real road geometry instead of 4-point sticks.",
+  "elements": [
+    {
+      "type": "way",
+      "id": 9000001,
+      "tags": { "highway": "primary", "name": "Araniko Highway" },
+      "geometry": [
+        { "lat": 27.6800, "lon": 85.4000 },
+        { "lat": 27.6740, "lon": 85.4140 },
+        { "lat": 27.6660, "lon": 85.4290 },
+        { "lat": 27.6580, "lon": 85.4470 },
+        { "lat": 27.6480, "lon": 85.4640 },
+        { "lat": 27.6400, "lon": 85.4800 },
+        { "lat": 27.6320, "lon": 85.4960 },
+        { "lat": 27.6260, "lon": 85.5080 },
+        { "lat": 27.6230, "lon": 85.5210 },
+        { "lat": 27.6210, "lon": 85.5439 },
+        { "lat": 27.6275, "lon": 85.5560 },
+        { "lat": 27.6350, "lon": 85.5700 },
+        { "lat": 27.6420, "lon": 85.5810 },
+        { "lat": 27.6480, "lon": 85.5900 },
+        { "lat": 27.6560, "lon": 85.6060 },
+        { "lat": 27.6620, "lon": 85.6180 },
+        { "lat": 27.6700, "lon": 85.6280 },
+        { "lat": 27.6770, "lon": 85.6420 },
+        { "lat": 27.6850, "lon": 85.6580 },
+        { "lat": 27.6920, "lon": 85.6700 },
+        { "lat": 27.7000, "lon": 85.6800 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000002,
+      "tags": { "highway": "secondary", "name": "Dhulikhel - Panauti Road" },
+      "geometry": [
+        { "lat": 27.6210, "lon": 85.5439 },
+        { "lat": 27.6140, "lon": 85.5410 },
+        { "lat": 27.6070, "lon": 85.5380 },
+        { "lat": 27.6010, "lon": 85.5360 },
+        { "lat": 27.5940, "lon": 85.5310 },
+        { "lat": 27.5880, "lon": 85.5260 },
+        { "lat": 27.5840, "lon": 85.5220 },
+        { "lat": 27.5800, "lon": 85.5170 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000003,
+      "tags": { "highway": "secondary", "name": "Banepa Inner Road" },
+      "geometry": [
+        { "lat": 27.6320, "lon": 85.4960 },
+        { "lat": 27.6318, "lon": 85.5020 },
+        { "lat": 27.6315, "lon": 85.5080 },
+        { "lat": 27.6312, "lon": 85.5140 },
+        { "lat": 27.6308, "lon": 85.5193 },
+        { "lat": 27.6300, "lon": 85.5250 },
+        { "lat": 27.6280, "lon": 85.5310 },
+        { "lat": 27.6260, "lon": 85.5370 },
+        { "lat": 27.6230, "lon": 85.5410 },
+        { "lat": 27.6210, "lon": 85.5439 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000004,
+      "tags": { "highway": "tertiary", "name": "Namobuddha Loop" },
+      "geometry": [
+        { "lat": 27.5800, "lon": 85.5170 },
+        { "lat": 27.5820, "lon": 85.5280 },
+        { "lat": 27.5860, "lon": 85.5410 },
+        { "lat": 27.5900, "lon": 85.5540 },
+        { "lat": 27.5940, "lon": 85.5670 },
+        { "lat": 27.5969, "lon": 85.5828 },
+        { "lat": 27.6020, "lon": 85.5760 },
+        { "lat": 27.6080, "lon": 85.5680 },
+        { "lat": 27.6140, "lon": 85.5580 },
+        { "lat": 27.6200, "lon": 85.5500 },
+        { "lat": 27.6210, "lon": 85.5439 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000005,
+      "tags": { "highway": "tertiary", "name": "Panchkhal Spur" },
+      "geometry": [
+        { "lat": 27.6700, "lon": 85.6280 },
+        { "lat": 27.6720, "lon": 85.6278 },
+        { "lat": 27.6736, "lon": 85.6276 },
+        { "lat": 27.6800, "lon": 85.6360 },
+        { "lat": 27.6850, "lon": 85.6420 },
+        { "lat": 27.6900, "lon": 85.6500 }
+      ]
+    },
+
+    { "type": "node", "id": 8100001, "lat": 27.6193, "lon": 85.5444, "tags": { "amenity": "hospital", "name": "Dhulikhel Hospital" } },
+    { "type": "node", "id": 8100002, "lat": 27.6322, "lon": 85.5200, "tags": { "amenity": "hospital", "name": "Scheer Memorial Hospital, Banepa" } },
+    { "type": "node", "id": 8100003, "lat": 27.5825, "lon": 85.5181, "tags": { "amenity": "hospital", "name": "Panauti PHCC" } },
+
+    {
+      "type": "way",
+      "id": 8200001,
+      "tags": { "boundary": "administrative", "admin_level": "9", "name": "Dhulikhel Ward 4" },
+      "geometry": [
+        { "lat": 27.6180, "lon": 85.5420 },
+        { "lat": 27.6230, "lon": 85.5420 },
+        { "lat": 27.6230, "lon": 85.5470 },
+        { "lat": 27.6180, "lon": 85.5470 },
+        { "lat": 27.6180, "lon": 85.5420 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 8200002,
+      "tags": { "boundary": "administrative", "admin_level": "9", "name": "Banepa Ward 6" },
+      "geometry": [
+        { "lat": 27.6280, "lon": 85.5160 },
+        { "lat": 27.6330, "lon": 85.5160 },
+        { "lat": 27.6330, "lon": 85.5220 },
+        { "lat": 27.6280, "lon": 85.5220 },
+        { "lat": 27.6280, "lon": 85.5160 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 8200003,
+      "tags": { "boundary": "administrative", "admin_level": "9", "name": "Panauti Ward 4" },
+      "geometry": [
+        { "lat": 27.5790, "lon": 85.5160 },
+        { "lat": 27.5820, "lon": 85.5160 },
+        { "lat": 27.5820, "lon": 85.5210 },
+        { "lat": 27.5790, "lon": 85.5210 },
+        { "lat": 27.5790, "lon": 85.5160 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 8200004,
+      "tags": { "boundary": "administrative", "admin_level": "9", "name": "Panchkhal Ward 2" },
+      "geometry": [
+        { "lat": 27.6710, "lon": 85.6260 },
+        { "lat": 27.6750, "lon": 85.6260 },
+        { "lat": 27.6750, "lon": 85.6310 },
+        { "lat": 27.6710, "lon": 85.6310 },
+        { "lat": 27.6710, "lon": 85.6260 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 8200005,
+      "tags": { "boundary": "administrative", "admin_level": "9", "name": "Namobuddha Ward 1" },
+      "geometry": [
+        { "lat": 27.5955, "lon": 85.5820 },
+        { "lat": 27.5990, "lon": 85.5820 },
+        { "lat": 27.5990, "lon": 85.5860 },
+        { "lat": 27.5955, "lon": 85.5860 },
+        { "lat": 27.5955, "lon": 85.5820 }
+      ]
+    },
+
+    {
+      "type": "way",
+      "id": 8300001,
+      "tags": { "landuse": "forest", "name": "Sunkoshi Forest" },
+      "geometry": [
+        { "lat": 27.7000, "lon": 85.7200 },
+        { "lat": 27.7100, "lon": 85.7200 },
+        { "lat": 27.7100, "lon": 85.7400 },
+        { "lat": 27.7000, "lon": 85.7400 },
+        { "lat": 27.7000, "lon": 85.7200 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 8300002,
+      "tags": { "natural": "wood", "name": "Namobuddha Hill" },
+      "geometry": [
+        { "lat": 27.5950, "lon": 85.5800 },
+        { "lat": 27.5990, "lon": 85.5800 },
+        { "lat": 27.5990, "lon": 85.5870 },
+        { "lat": 27.5950, "lon": 85.5870 },
+        { "lat": 27.5950, "lon": 85.5800 }
+      ]
+    }
+  ]
+}

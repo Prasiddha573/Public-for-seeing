@@ -1,0 +1,156 @@
+{
+  "version": 0.6,
+  "generator": "tactical-disaster-simulation-backend-seed-v2",
+  "_comment": "Densified intersection graph. Each way now carries many intermediate latitude/longitude nodes so A* produces a meaningful road-following path instead of a near-straight displacement. Junctions between named roads share the exact same (lat, lon) tuple so the graph connects through them as proper intersections (the canonical 'intersection is a node' model from the user's brief).",
+  "elements": [
+    {
+      "type": "way",
+      "id": 9000001,
+      "tags": { "highway": "primary", "name": "Araniko Highway" },
+      "geometry": [
+        { "lat": 27.6800, "lon": 85.4000 },
+        { "lat": 27.6740, "lon": 85.4140 },
+        { "lat": 27.6660, "lon": 85.4290 },
+        { "lat": 27.6580, "lon": 85.4470 },
+        { "lat": 27.6480, "lon": 85.4640 },
+        { "lat": 27.6400, "lon": 85.4800 },
+        { "lat": 27.6320, "lon": 85.4960 },
+        { "lat": 27.6260, "lon": 85.5080 },
+        { "lat": 27.6230, "lon": 85.5210 },
+        { "lat": 27.6210, "lon": 85.5439 },
+        { "lat": 27.6275, "lon": 85.5560 },
+        { "lat": 27.6350, "lon": 85.5700 },
+        { "lat": 27.6420, "lon": 85.5810 },
+        { "lat": 27.6480, "lon": 85.5900 },
+        { "lat": 27.6560, "lon": 85.6060 },
+        { "lat": 27.6620, "lon": 85.6180 },
+        { "lat": 27.6700, "lon": 85.6280 },
+        { "lat": 27.6770, "lon": 85.6420 },
+        { "lat": 27.6850, "lon": 85.6580 },
+        { "lat": 27.6920, "lon": 85.6700 },
+        { "lat": 27.7000, "lon": 85.6800 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000002,
+      "tags": { "highway": "secondary", "name": "Dhulikhel - Panauti Road" },
+      "geometry": [
+        { "lat": 27.6210, "lon": 85.5439 },
+        { "lat": 27.6140, "lon": 85.5410 },
+        { "lat": 27.6070, "lon": 85.5380 },
+        { "lat": 27.6010, "lon": 85.5360 },
+        { "lat": 27.5940, "lon": 85.5310 },
+        { "lat": 27.5880, "lon": 85.5260 },
+        { "lat": 27.5840, "lon": 85.5220 },
+        { "lat": 27.5800, "lon": 85.5170 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000003,
+      "tags": { "highway": "secondary", "name": "Banepa Inner Road" },
+      "geometry": [
+        { "lat": 27.6320, "lon": 85.4960 },
+        { "lat": 27.6318, "lon": 85.5020 },
+        { "lat": 27.6315, "lon": 85.5080 },
+        { "lat": 27.6312, "lon": 85.5140 },
+        { "lat": 27.6308, "lon": 85.5193 },
+        { "lat": 27.6300, "lon": 85.5250 },
+        { "lat": 27.6280, "lon": 85.5310 },
+        { "lat": 27.6260, "lon": 85.5370 },
+        { "lat": 27.6230, "lon": 85.5410 },
+        { "lat": 27.6210, "lon": 85.5439 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000004,
+      "tags": { "highway": "tertiary", "name": "Namobuddha Loop" },
+      "geometry": [
+        { "lat": 27.5800, "lon": 85.5170 },
+        { "lat": 27.5820, "lon": 85.5280 },
+        { "lat": 27.5860, "lon": 85.5410 },
+        { "lat": 27.5900, "lon": 85.5540 },
+        { "lat": 27.5940, "lon": 85.5670 },
+        { "lat": 27.5969, "lon": 85.5828 },
+        { "lat": 27.6020, "lon": 85.5760 },
+        { "lat": 27.6080, "lon": 85.5680 },
+        { "lat": 27.6140, "lon": 85.5580 },
+        { "lat": 27.6200, "lon": 85.5500 },
+        { "lat": 27.6210, "lon": 85.5439 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000005,
+      "tags": { "highway": "tertiary", "name": "Panchkhal Spur" },
+      "geometry": [
+        { "lat": 27.6700, "lon": 85.6280 },
+        { "lat": 27.6720, "lon": 85.6278 },
+        { "lat": 27.6736, "lon": 85.6276 },
+        { "lat": 27.6800, "lon": 85.6360 },
+        { "lat": 27.6850, "lon": 85.6420 },
+        { "lat": 27.6900, "lon": 85.6500 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000006,
+      "tags": { "highway": "residential", "name": "Banepa Ward 6 Lane" },
+      "geometry": [
+        { "lat": 27.6308, "lon": 85.5193 },
+        { "lat": 27.6298, "lon": 85.5215 },
+        { "lat": 27.6290, "lon": 85.5240 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000007,
+      "tags": { "highway": "residential", "name": "Dhulikhel Hospital Approach" },
+      "geometry": [
+        { "lat": 27.6210, "lon": 85.5439 },
+        { "lat": 27.6205, "lon": 85.5445 },
+        { "lat": 27.6193, "lon": 85.5444 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000008,
+      "tags": { "highway": "residential", "name": "Scheer Memorial Approach" },
+      "geometry": [
+        { "lat": 27.6320, "lon": 85.4960 },
+        { "lat": 27.6322, "lon": 85.5080 },
+        { "lat": 27.6322, "lon": 85.5200 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000009,
+      "tags": { "highway": "residential", "name": "Panauti PHCC Approach" },
+      "geometry": [
+        { "lat": 27.5800, "lon": 85.5170 },
+        { "lat": 27.5811, "lon": 85.5195 },
+        { "lat": 27.5825, "lon": 85.5181 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000010,
+      "tags": { "highway": "residential", "name": "Namobuddha Ward 1 Lane" },
+      "geometry": [
+        { "lat": 27.5969, "lon": 85.5828 },
+        { "lat": 27.5980, "lon": 85.5840 }
+      ]
+    },
+    {
+      "type": "way",
+      "id": 9000011,
+      "tags": { "highway": "residential", "name": "Panchkhal Ward 2 Lane" },
+      "geometry": [
+        { "lat": 27.6736, "lon": 85.6276 },
+        { "lat": 27.6720, "lon": 85.6290 }
+      ]
+    }
+  ]
+}
